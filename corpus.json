@@ -1,0 +1,17 @@
+{
+ "corpus": "ch/neuchatel/acts",
+ "path": "switzerland/neuchatel/acts",
+ "acts": 328,
+ "future_branch": "futur",
+ "publisher": "Chancellerie d'Etat de Neuchâtel, Recueil systématique de la législation neuchâteloise (RSN)",
+ "name": "Neuchâtel",
+ "code": "CH-NE",
+ "language": "fr",
+ "coverage": "328 acts, 328 dated versions from 2008-06-01 to 2026-08-26; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2008-06-01",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: Chancellerie d'Etat de Neuchâtel, Recueil systématique de la législation neuchâteloise (RSN).",
+ "in_force_trailer": "In-force"
+}
